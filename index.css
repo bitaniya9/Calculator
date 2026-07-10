@@ -1,0 +1,91 @@
+/* body {
+  background-color: black;
+} */
+body {
+  background-color: pink;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  min-height: 100vh;
+}
+.calculator-srcreen {
+  height: 80px;
+}
+.claculator-container {
+  background-color: black;
+  border-radius: 12px;
+  width: 300px;
+  max-width: 90%;
+  max-height: 100vh;
+  box-sizing: border-box;
+  padding-bottom: 1.5rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.extra-button-contaniner {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  width: 100%;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  padding: 10px 0px;
+}
+
+.extra-button {
+  color: white;
+}
+.right-item {
+  display: flex;
+  justify-content: center;
+  margin-left: auto;
+  border: 1px solid white;
+  border-radius: 12px 0 0 12px;
+  width: 40px;
+}
+.horizontal-line {
+  background-color: rgb(120, 118, 118);
+  margin-top: 2px;
+  margin-bottom: 2px;
+  height: 0.5px;
+  border: none;
+}
+button,
+.extra-button {
+  cursor: pointer;
+}
+.button-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin-top: 20px;
+  gap: 7px;
+}
+
+.red-number {
+  color: rgb(206, 73, 73) !important;
+}
+.green-number {
+  color: rgb(6, 166, 68) !important;
+}
+.number-with-color {
+  background-color: rgb(6, 166, 68) !important;
+  font-size: larger;
+  font-weight: bold;
+}
+.number {
+  border-radius: 50%;
+  border: none;
+  width: 50px;
+  height: 50px;
+  color: white;
+  background-color: rgb(43, 42, 42);
+  font-size: larger;
+  font-weight: 500;
+}
+
+#equal {
+  font-weight: bold;
+  font-size: larger;
+}
