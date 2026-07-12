@@ -14,7 +14,9 @@
   </head>
   <body>
     <div class="claculator-container">
-      <div class="calculator-srcreen"></div>
+      <div class="calculator-srcreen">
+        <input id="display" />
+      </div>
       <div class="extra-button-contaniner">
         <div class="extra-button left-item">
           <i class="fa-solid fa-clock-rotate-left"></i>
@@ -35,22 +37,28 @@
         <button id="C" class="red-number number">C</button>
         <button id="bracket" class="green-number number">()</button>
         <button id="percentage" class="green-number number">%</button>
-        <button id="division" class="green-number number">/</button>
+        <button id="division" class="green-number number" onclick="divide()">
+          /
+        </button>
 
         <button id="seven" class="number">7</button>
         <button id="eight" class="number">8</button>
         <button id="nine" class="number">9</button>
-        <button id="multiply" class="green-number number">X</button>
+        <button id="multiply" class="green-number number" onclick="multiply()">
+          X
+        </button>
 
         <button id="four" class="number">4</button>
         <button id="five" class="number">5</button>
         <button id="six" class="number">6</button>
-        <button id="minus" class="green-number number">-</button>
+        <button id="minus" class="green-number number" onclick="substract()">
+          -
+        </button>
 
         <button id="one" class="number">1</button>
         <button id="two" class="number">2</button>
         <button id="three" class="number">3</button>
-        <button id="plus" class="green-number number">+</button>
+        <button id="plus" class="green-number number" onclick="add()">+</button>
 
         <button id="plusOrMinus" class="number">+/-</button>
         <button id="zero" class="number">0</button>
@@ -58,5 +66,6 @@
         <button id="equal" class="number-with-color number">=</button>
       </div>
     </div>
+    <script src="index.js"></script>
   </body>
 </html>
