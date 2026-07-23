@@ -1,3 +1,7 @@
+const buttons = document.querySelectorAll("button");
+const display = document.getElementById("display");
+let displayValue = "";
+
 function add(x, y) {
   return x + y;
 }
